@@ -1,14 +1,13 @@
 {
-  "date": "2026-11-27",
-  "repo": "VictorTaelin/uniichat",
-  "url": "https://github.com/VictorTaelin/uniichat",
-  "description": "",
+  "date": "2026-11-28",
+  "repo": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
   "language": "TypeScript",
-  "stars": 691,
-  "summary": "The memory tree is the part I'd actually borrow: instead of the usual context compaction, UniiChat merges neighboring one-line summaries into a binary tree in the background with a cheap model, so every call gets a 128 KB view where recent messages are verbatim and older ones fade into broader lines, and the agent can zoom back to any original without losing anything. It's about as local-first as an agent server gets\u2014your history is JSON lines in ~/.unii, one `bun Server.ts` runs it, and every window (browser, terminal, a Mac it can drive) is just a view into the single thread the server owns, which is a useful inverse of the many-sessions routing I do in PenguPool. The per-file design-in-header-comments and the \"it's vibe-coded, expect bugs\" framing make it readable enough to fork, which I respect more than most agent frameworks that bury their architecture behind abstractions.",
+  "stars": 92021,
+  "summary": "HyperFrames is a deterministic HTML/CSS-to-MP4 renderer that ships as an installable skill for coding agents, so Claude Code or Codex can produce a frame-accurate video by editing text instead of shelling out to a black-box diffusion model, which is the right abstraction because it keeps the agent inside the loop it's already good at. The Apache-2.0, local-CLI design means I can slot it into PenguPool as another output target for a routed session or trigger it from AgentOn Pocket when I want a short demo clip generated on my phone without opening a timeline. What I like most is the edit model: you mark one word and the agent patches just that frame, treating the project as a structured document you can diff rather than a rendered blob you have to regenerate, which is how I'd want any agent-driven creative tool to behave.",
   "model": "qwen3.8:27b",
   "history": [
-    "Nutlope/hallmark",
     "peterjohannmedina/heurchain",
     "unclecode/crawl4ai",
     "amontlabs/lcu",
@@ -37,6 +36,7 @@
     "sumleo/RLCDAlignBench",
     "anthropics/knowledge-work-plugins",
     "Prefrontal-AI/latent-sparse-attention",
-    "VictorTaelin/uniichat"
+    "VictorTaelin/uniichat",
+    "heygen-com/hyperframes"
   ]
 }
