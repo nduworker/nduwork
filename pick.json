@@ -1,14 +1,13 @@
 {
-  "date": "2026-11-28",
-  "repo": "heygen-com/hyperframes",
-  "url": "https://github.com/heygen-com/hyperframes",
-  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-  "language": "TypeScript",
-  "stars": 92021,
-  "summary": "HyperFrames is a deterministic HTML/CSS-to-MP4 renderer that ships as an installable skill for coding agents, so Claude Code or Codex can produce a frame-accurate video by editing text instead of shelling out to a black-box diffusion model, which is the right abstraction because it keeps the agent inside the loop it's already good at. The Apache-2.0, local-CLI design means I can slot it into PenguPool as another output target for a routed session or trigger it from AgentOn Pocket when I want a short demo clip generated on my phone without opening a timeline. What I like most is the edit model: you mark one word and the agent patches just that frame, treating the project as a structured document you can diff rather than a rendered blob you have to regenerate, which is how I'd want any agent-driven creative tool to behave.",
+  "date": "2026-11-29",
+  "repo": "homeassistant-ai/ha-mcp",
+  "url": "https://github.com/homeassistant-ai/ha-mcp",
+  "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+  "language": "Python",
+  "stars": 8185,
+  "summary": "ha-mcp exposes 87 Home Assistant operations as MCP tools so any MCP client can draft automations, flip entities, and read state without you hand-editing YAML, and the in-process integration runs the server inside your existing HA instance with no sidecar container to babysit. What sells me on it is the trust model: a dedicated local-only user, a scoped token, and the option to keep the listener off the network entirely, which is the kind of narrow, observable boundary I want when an agent can mutate your house. It slots right next to AgentOn Pocket and PenguPool in my mental model of \"give an agent a small, well-defined tool surface and let it absorb the toil.",
   "model": "qwen3.8:27b",
   "history": [
-    "peterjohannmedina/heurchain",
     "unclecode/crawl4ai",
     "amontlabs/lcu",
     "HKUDS/CLI-Anything",
@@ -37,6 +36,7 @@
     "anthropics/knowledge-work-plugins",
     "Prefrontal-AI/latent-sparse-attention",
     "VictorTaelin/uniichat",
-    "heygen-com/hyperframes"
+    "heygen-com/hyperframes",
+    "homeassistant-ai/ha-mcp"
   ]
 }
