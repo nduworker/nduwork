@@ -1,14 +1,13 @@
 {
-  "date": "2026-11-29",
-  "repo": "homeassistant-ai/ha-mcp",
-  "url": "https://github.com/homeassistant-ai/ha-mcp",
-  "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-  "language": "Python",
-  "stars": 8185,
-  "summary": "ha-mcp exposes 87 Home Assistant operations as MCP tools so any MCP client can draft automations, flip entities, and read state without you hand-editing YAML, and the in-process integration runs the server inside your existing HA instance with no sidecar container to babysit. What sells me on it is the trust model: a dedicated local-only user, a scoped token, and the option to keep the listener off the network entirely, which is the kind of narrow, observable boundary I want when an agent can mutate your house. It slots right next to AgentOn Pocket and PenguPool in my mental model of \"give an agent a small, well-defined tool surface and let it absorb the toil.",
+  "date": "2026-11-30",
+  "repo": "amontlabs/lcu",
+  "url": "https://github.com/amontlabs/lcu",
+  "description": "Codex computer use, decoupled from the app, for usage inside any harness.",
+  "language": "JavaScript",
+  "stars": 2578,
+  "summary": "LCU rips Codex's computer-use runtime out of the Codex app and re-exposes it as a plain stdio MCP server, so any harness I'm already running \u2014 Claude Code, Codex CLI, whatever PenguPool is routing a session through \u2014 gets desktop control without being locked to one vendor's UI. What sells me is the approval design: the model can't see or fake the approval pane, Touch ID gates \"always allow\" and revoke, high-risk apps surface the runtime's own warning, and the app hosting the agent is never auto-approved, which is the trust boundary I want before a phone-driven AgentOn Pocket session starts clicking in Zed or Safari. It's a small, local-first adapter that removes the \"which app do I open to supervise this agent\" toil, and the cross-turn flag means a background subagent doesn't lose its desktop handle the moment its originating turn ends.",
   "model": "qwen3.8:27b",
   "history": [
-    "unclecode/crawl4ai",
     "amontlabs/lcu",
     "HKUDS/CLI-Anything",
     "wshobson/agents",
@@ -37,6 +36,7 @@
     "Prefrontal-AI/latent-sparse-attention",
     "VictorTaelin/uniichat",
     "heygen-com/hyperframes",
-    "homeassistant-ai/ha-mcp"
+    "homeassistant-ai/ha-mcp",
+    "amontlabs/lcu"
   ]
 }
