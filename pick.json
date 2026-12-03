@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-02",
-  "repo": "wshobson/agents",
-  "url": "https://github.com/wshobson/agents",
-  "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-  "language": "Python",
-  "stars": 43134,
-  "summary": "I like that wshobson/agents treats the agent, skill, and command layer as a generated artifact: you write one Markdown source in the Claude Code plugin format, and adapters under tools/adapters/ emit the TOML, prompt templates, and permission translations each harness needs, with CI running the output through Codex CLI, OpenCode, Antigravity, and Pi to catch drift. That is exactly the duplication problem PenguPool and AgentOn Pocket run into when routing sessions across Claude and Codex \u2014 a single source of truth with a capability matrix is far more maintainable than hand-copying prompt logic per backend. The eval layer earns my trust: static structural checks via plugin-eval, Monte Carlo and LLM-judge scorecards with confidence intervals, and the README is upfront that those scores describe model assessments, not proof a task succeeds in a real project.",
+  "date": "2026-12-03",
+  "repo": "RizRiyz/luvus",
+  "url": "https://github.com/RizRiyz/luvus",
+  "description": "Mission control for your AI agents",
+  "language": "Rust",
+  "stars": 1024,
+  "summary": "Luvus is a Rust TUI that gives you split-pane workspaces for running and observing multiple coding agents at once \u2014 live status, token and cost counters, context-use bars, and a Commander composer that routes prompts to specific panes without switching focus. It slots right next to PenguPool in my mental model: same problem of fanning out agent sessions and keeping them observable, but as a standalone terminal with persistent workspaces and a worktree-based task queue instead of a VS Code extension. The Luvus Web pairing (read-only-by-default browser client, opt-in control, QR-paired) is basically the phone-access layer I built into AgentOn Pocket, so it's interesting to see someone else land on the same shape with a local-first, Apache-2.0 footprint.",
   "model": "qwen3.8:27b",
   "history": [
-    "HKUDS/CLI-Anything",
     "wshobson/agents",
     "Imbad0202/academic-research-skills",
     "snap-research/locomo",
@@ -37,6 +36,7 @@
     "heygen-com/hyperframes",
     "homeassistant-ai/ha-mcp",
     "amontlabs/lcu",
-    "wshobson/agents"
+    "wshobson/agents",
+    "RizRiyz/luvus"
   ]
 }
