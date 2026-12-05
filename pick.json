@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-04",
-  "repo": "ai-job-search-dev/ai-job-search",
-  "url": "https://github.com/ai-job-search-dev/ai-job-search",
-  "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-  "language": "Python",
-  "stars": 74563,
-  "summary": "ai-job-search is a forkable, local-first workflow that chains six Claude Code commands\u2014scrape postings, rank fit, draft a tailored CV and cover letter, prep interviews, track outcomes\u2014and the drafter-reviewer pipeline it uses for grounded applications is the same core problem Proreerfolio tackles, just shipped as a CLI toolkit you own rather than a hosted product. The composability is what caught my eye: the core is language- and country-agnostic, portal scrapers live in a separate community repo you copy in, and an AGENTS.md contract lets the same skills run under Codex or Gemini CLI, which is the multi-agent routing philosophy I'm already building toward with PenguPool. I'll grant that \"runs on your machine\" still assumes a paid Claude subscription or API credits, so it's local in the data-and-logic sense, not the zero-cost sense, but for a tool that keeps your career data off a third-party server and lets you inspect every step of the pipeline, it's a reasonable trade.",
+  "date": "2026-12-05",
+  "repo": "janestreet/bonsai",
+  "url": "https://github.com/janestreet/bonsai",
+  "description": "A library for building dynamic webapps, using Js_of_ocaml",
+  "language": "OCaml",
+  "stars": 1468,
+  "summary": "Bonsai separates state, incrementality, and rendering into independent primitives you compose a la carte, which is the same decomposition I reach for when routing concurrent agent sessions in PenguPool or wiring a phone-side control loop in AgentOn Pocket: small, observable, locally testable units rather than one monolithic component. The expect-test model \u2014 drive a DOM programmatically, assert on the diff, never open a browser \u2014 is exactly the \"observe and trust\" loop I want from anything I ship, and it removes the toil of manual click-through testing for small tools. What sells me is that it's a quiet, principled system written in OCaml so the same types carry from backend to frontend, the opposite of the framework-of-the-week hype cycle I try to avoid.",
   "model": "qwen3.8:27b",
   "history": [
-    "Imbad0202/academic-research-skills",
     "snap-research/locomo",
     "VectifyAI/PageIndex",
     "topoteretes/cognee",
@@ -37,6 +36,7 @@
     "amontlabs/lcu",
     "wshobson/agents",
     "RizRiyz/luvus",
-    "ai-job-search-dev/ai-job-search"
+    "ai-job-search-dev/ai-job-search",
+    "janestreet/bonsai"
   ]
 }
