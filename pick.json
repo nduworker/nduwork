@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-05",
-  "repo": "janestreet/bonsai",
-  "url": "https://github.com/janestreet/bonsai",
-  "description": "A library for building dynamic webapps, using Js_of_ocaml",
-  "language": "OCaml",
-  "stars": 1468,
-  "summary": "Bonsai separates state, incrementality, and rendering into independent primitives you compose a la carte, which is the same decomposition I reach for when routing concurrent agent sessions in PenguPool or wiring a phone-side control loop in AgentOn Pocket: small, observable, locally testable units rather than one monolithic component. The expect-test model \u2014 drive a DOM programmatically, assert on the diff, never open a browser \u2014 is exactly the \"observe and trust\" loop I want from anything I ship, and it removes the toil of manual click-through testing for small tools. What sells me is that it's a quiet, principled system written in OCaml so the same types carry from backend to frontend, the opposite of the framework-of-the-week hype cycle I try to avoid.",
+  "date": "2026-12-06",
+  "repo": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "language": "TypeScript",
+  "stars": 22087,
+  "summary": "The plugin spec here is a manifest-and-directory convention for extending agent behavior without forking the host, which is the kind of small composable contract I like seeing formalized outside my own PenguPool routing layer. The `cli-for-agent` plugin is the one I'd actually steal: a checklist for making CLIs idempotent, dry-run-able, and example-rich enough that a coding agent won't hallucinate a flag, which is exactly the failure mode I hit when AgentOn Pocket shells out to tools from my phone. And `orchestrate`'s planner-worker-verifier split with structured handoffs is a useful reference for the multi-session routing I'm still hand-rolling in PenguPool, even if I'd keep the whole thing local-first rather than fanning out to cloud agents.",
   "model": "qwen3.8:27b",
   "history": [
-    "snap-research/locomo",
     "VectifyAI/PageIndex",
     "topoteretes/cognee",
     "thesysdev/openui",
@@ -37,6 +36,7 @@
     "wshobson/agents",
     "RizRiyz/luvus",
     "ai-job-search-dev/ai-job-search",
-    "janestreet/bonsai"
+    "janestreet/bonsai",
+    "cursor/plugins"
   ]
 }
