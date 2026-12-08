@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-06",
-  "repo": "cursor/plugins",
-  "url": "https://github.com/cursor/plugins",
-  "description": "Cursor plugin specification and official plugins",
+  "date": "2026-12-07",
+  "repo": "meta/astryx",
+  "url": "https://github.com/meta/astryx",
+  "description": "An open source design system that's fully customizable and agent ready",
   "language": "TypeScript",
-  "stars": 22087,
-  "summary": "The plugin spec here is a manifest-and-directory convention for extending agent behavior without forking the host, which is the kind of small composable contract I like seeing formalized outside my own PenguPool routing layer. The `cli-for-agent` plugin is the one I'd actually steal: a checklist for making CLIs idempotent, dry-run-able, and example-rich enough that a coding agent won't hallucinate a flag, which is exactly the failure mode I hit when AgentOn Pocket shells out to tools from my phone. And `orchestrate`'s planner-worker-verifier split with structured handoffs is a useful reference for the multi-session routing I'm still hand-rolling in PenguPool, even if I'd keep the whole thing local-first rather than fanning out to cloud agents.",
+  "stars": 35407,
+  "summary": "Meta open-sourced Astryx, the design system that's powered 13,000+ internal apps, and the part that actually caught my eye isn't the 150 components or the StyleX theming layer \u2014 it's that the CLI's `init` command writes a project guide straight into `AGENTS.md` and `CLAUDE.md` so a coding agent scaffolds UI from the same reference a human would, with no separate agent SDK or wrapper. That's the \"agent-ready\" framing made concrete, and it lines up with how I route sessions in PenguPool and AgentOn Pocket, where the agent needs to know the project's conventions without a human in the loop. The open-internals model (swizzle ejects a component's full source so you own it) and the no-build-plugin, no-PostCSS setup also scratch the local-first, composable itch: you can drop it into a small project without adopting a whole toolchain, which is the kind of low-toil integration I look for.",
   "model": "qwen3.8:27b",
   "history": [
-    "VectifyAI/PageIndex",
     "topoteretes/cognee",
     "thesysdev/openui",
     "AgentMemoryRepo/agentmemoryrepo",
@@ -37,6 +36,7 @@
     "RizRiyz/luvus",
     "ai-job-search-dev/ai-job-search",
     "janestreet/bonsai",
-    "cursor/plugins"
+    "cursor/plugins",
+    "meta/astryx"
   ]
 }
