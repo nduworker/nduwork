@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-07",
-  "repo": "meta/astryx",
-  "url": "https://github.com/meta/astryx",
-  "description": "An open source design system that's fully customizable and agent ready",
-  "language": "TypeScript",
-  "stars": 35407,
-  "summary": "Meta open-sourced Astryx, the design system that's powered 13,000+ internal apps, and the part that actually caught my eye isn't the 150 components or the StyleX theming layer \u2014 it's that the CLI's `init` command writes a project guide straight into `AGENTS.md` and `CLAUDE.md` so a coding agent scaffolds UI from the same reference a human would, with no separate agent SDK or wrapper. That's the \"agent-ready\" framing made concrete, and it lines up with how I route sessions in PenguPool and AgentOn Pocket, where the agent needs to know the project's conventions without a human in the loop. The open-internals model (swizzle ejects a component's full source so you own it) and the no-build-plugin, no-PostCSS setup also scratch the local-first, composable itch: you can drop it into a small project without adopting a whole toolchain, which is the kind of low-toil integration I look for.",
+  "date": "2026-12-08",
+  "repo": "google-research/harness2",
+  "url": "https://github.com/google-research/harness2",
+  "description": "",
+  "language": "Python",
+  "stars": 27522,
+  "summary": "The idea of treating the system around a model\u2014prompts, tool guidance, memory, subagent delegation, plugins\u2014as a separate, optimizable object is the right abstraction for anyone building agent tooling like PenguPool or AgentOn Pocket, and the Propose-Probe-Compose loop gives you a concrete way to refine that harness without ground-truth labels. What sold me is that the local demo runs with deterministic editors and no credentials, so you can actually watch the contrastive step and trust what it's doing before you wire in a real model. The eight-component decomposition maps almost one-to-one onto the knobs I already turn when routing sessions in PenguPool, so this is a useful reference for making those choices systematic rather than ad hoc, and the Codex executor support means I can slot it into the same pipeline I drive from AgentOn Pocket on my phone.",
   "model": "qwen3.8:27b",
   "history": [
-    "topoteretes/cognee",
     "thesysdev/openui",
     "AgentMemoryRepo/agentmemoryrepo",
     "jamiepine/voicebox",
@@ -37,6 +36,7 @@
     "ai-job-search-dev/ai-job-search",
     "janestreet/bonsai",
     "cursor/plugins",
-    "meta/astryx"
+    "meta/astryx",
+    "google-research/harness2"
   ]
 }
