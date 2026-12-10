@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-08",
-  "repo": "google-research/harness2",
-  "url": "https://github.com/google-research/harness2",
-  "description": "",
+  "date": "2026-12-09",
+  "repo": "AgriciDaniel/claude-seo",
+  "url": "https://github.com/AgriciDaniel/claude-seo",
+  "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
   "language": "Python",
-  "stars": 27522,
-  "summary": "The idea of treating the system around a model\u2014prompts, tool guidance, memory, subagent delegation, plugins\u2014as a separate, optimizable object is the right abstraction for anyone building agent tooling like PenguPool or AgentOn Pocket, and the Propose-Probe-Compose loop gives you a concrete way to refine that harness without ground-truth labels. What sold me is that the local demo runs with deterministic editors and no credentials, so you can actually watch the contrastive step and trust what it's doing before you wire in a real model. The eight-component decomposition maps almost one-to-one onto the knobs I already turn when routing sessions in PenguPool, so this is a useful reference for making those choices systematic rather than ad hoc, and the Codex executor support means I can slot it into the same pipeline I drive from AgentOn Pocket on my phone.",
+  "stars": 35305,
+  "summary": "The agent fan-out pattern here\u2014twelve to eighteen specialist agents running in parallel on a single site, each owning one slice of the audit\u2014maps almost directly onto the session-routing problem I'm solving in PenguPool, and the 29-skill / 20-agent decomposition is a cleaner composable breakdown than most multi-agent demos I see. What actually pulled me in past the heavy README marketing is the agent-readiness layer: checks for llms.txt, WebMCP, and Lighthouse agentic browsing answer the question of whether a site is even parseable by an AI agent, which is the exact problem I need to solve for Proreerfolio and Oh Tidepool if I want them cited by the search layer that's replacing keyword ranking. It's MIT-licensed and the 4,700+ passing tests suggest the skill definitions are real, but I'll be honest: the \"meet the team\" section with named agent characters and a Skool community link makes me want to skip straight to the source.",
   "model": "qwen3.8:27b",
   "history": [
-    "thesysdev/openui",
     "AgentMemoryRepo/agentmemoryrepo",
     "jamiepine/voicebox",
     "emilkowalski/skills",
@@ -37,6 +36,7 @@
     "janestreet/bonsai",
     "cursor/plugins",
     "meta/astryx",
-    "google-research/harness2"
+    "google-research/harness2",
+    "AgriciDaniel/claude-seo"
   ]
 }
