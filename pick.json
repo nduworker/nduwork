@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-09",
-  "repo": "AgriciDaniel/claude-seo",
-  "url": "https://github.com/AgriciDaniel/claude-seo",
-  "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
-  "language": "Python",
-  "stars": 35305,
-  "summary": "The agent fan-out pattern here\u2014twelve to eighteen specialist agents running in parallel on a single site, each owning one slice of the audit\u2014maps almost directly onto the session-routing problem I'm solving in PenguPool, and the 29-skill / 20-agent decomposition is a cleaner composable breakdown than most multi-agent demos I see. What actually pulled me in past the heavy README marketing is the agent-readiness layer: checks for llms.txt, WebMCP, and Lighthouse agentic browsing answer the question of whether a site is even parseable by an AI agent, which is the exact problem I need to solve for Proreerfolio and Oh Tidepool if I want them cited by the search layer that's replacing keyword ranking. It's MIT-licensed and the 4,700+ passing tests suggest the skill definitions are real, but I'll be honest: the \"meet the team\" section with named agent characters and a Skool community link makes me want to skip straight to the source.",
+  "date": "2026-12-10",
+  "repo": "satnaing/shadcn-admin",
+  "url": "https://github.com/satnaing/shadcn-admin",
+  "description": "Admin Dashboard UI built with Shadcn and Vite.",
+  "language": "TypeScript",
+  "stars": 17263,
+  "summary": "What I like about this is that it's explicitly not a starter template \u2014 it's a reference collection of dashboard pages you cherry-pick from, which fits how I think about building: own your components, compose small pieces, don't inherit a monolith you'll fight in six months. The RTL work is the detail that sold me: they tag which Radix components are safe to update via the shadcn CLI and which need manual merges, so you don't silently lose layout fixes on the next `npx shadcn add`. For Proreerfolio's admin side and the occasional internal tool I need to ship with a sidebar, global search, and a command palette, this saves me the first afternoon of wiring TanStack Router into shadcn without pulling in a framework I'd outgrow.",
   "model": "qwen3.8:27b",
   "history": [
-    "AgentMemoryRepo/agentmemoryrepo",
     "jamiepine/voicebox",
     "emilkowalski/skills",
     "apache/maka",
@@ -37,6 +36,7 @@
     "cursor/plugins",
     "meta/astryx",
     "google-research/harness2",
-    "AgriciDaniel/claude-seo"
+    "AgriciDaniel/claude-seo",
+    "satnaing/shadcn-admin"
   ]
 }
