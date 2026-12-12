@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-10",
-  "repo": "satnaing/shadcn-admin",
-  "url": "https://github.com/satnaing/shadcn-admin",
-  "description": "Admin Dashboard UI built with Shadcn and Vite.",
-  "language": "TypeScript",
-  "stars": 17263,
-  "summary": "What I like about this is that it's explicitly not a starter template \u2014 it's a reference collection of dashboard pages you cherry-pick from, which fits how I think about building: own your components, compose small pieces, don't inherit a monolith you'll fight in six months. The RTL work is the detail that sold me: they tag which Radix components are safe to update via the shadcn CLI and which need manual merges, so you don't silently lose layout fixes on the next `npx shadcn add`. For Proreerfolio's admin side and the occasional internal tool I need to ship with a sidebar, global search, and a command palette, this saves me the first afternoon of wiring TanStack Router into shadcn without pulling in a framework I'd outgrow.",
+  "date": "2026-12-11",
+  "repo": "sumleo/RLCDAlignBench",
+  "url": "https://github.com/sumleo/RLCDAlignBench",
+  "description": "RLCDAlignBench: 44 alignment-failure detection benchmarks and code for 'Just Ask Jev' (RLCD zero-shot detector of AI alignment failures)",
+  "language": "Python",
+  "stars": 34,
+  "summary": "I like the question/context separation in Jev's design: instead of training a detector per failure mode, you ask calibrated probability questions about a single input and read the distribution, which is the same move I want PenguPool's routed agent sessions to make\u2014report a confidence vector rather than a single argmax answer you then have to trust blindly. The 44-benchmark, 7,193-instance spread across ten failure types and five target models is a realistic stress-test for that readout, and the battery linter that flags criteria leakage tells me the authors actually shipped this pipeline, not just ran a notebook. For Proreerfolio's job-fit checks, the headline result that probability readouts beat supervised baselines on 25 of 31 benchmarks is a direct argument against binary pass/fail scoring in favour of the kind of calibrated, grounded assessment I've been trying to build.",
   "model": "qwen3.8:27b",
   "history": [
-    "jamiepine/voicebox",
     "emilkowalski/skills",
     "apache/maka",
     "nautechsystems/nautilus_trader",
@@ -37,6 +36,7 @@
     "meta/astryx",
     "google-research/harness2",
     "AgriciDaniel/claude-seo",
-    "satnaing/shadcn-admin"
+    "satnaing/shadcn-admin",
+    "sumleo/RLCDAlignBench"
   ]
 }
