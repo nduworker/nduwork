@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-11",
-  "repo": "sumleo/RLCDAlignBench",
-  "url": "https://github.com/sumleo/RLCDAlignBench",
-  "description": "RLCDAlignBench: 44 alignment-failure detection benchmarks and code for 'Just Ask Jev' (RLCD zero-shot detector of AI alignment failures)",
-  "language": "Python",
-  "stars": 34,
-  "summary": "I like the question/context separation in Jev's design: instead of training a detector per failure mode, you ask calibrated probability questions about a single input and read the distribution, which is the same move I want PenguPool's routed agent sessions to make\u2014report a confidence vector rather than a single argmax answer you then have to trust blindly. The 44-benchmark, 7,193-instance spread across ten failure types and five target models is a realistic stress-test for that readout, and the battery linter that flags criteria leakage tells me the authors actually shipped this pipeline, not just ran a notebook. For Proreerfolio's job-fit checks, the headline result that probability readouts beat supervised baselines on 25 of 31 benchmarks is a direct argument against binary pass/fail scoring in favour of the kind of calibrated, grounded assessment I've been trying to build.",
+  "date": "2026-12-12",
+  "repo": "Muvon/octomind",
+  "url": "https://github.com/Muvon/octomind",
+  "description": "Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Runs in terminal, CI, or as a daemon.",
+  "language": "Rust",
+  "stars": 669,
+  "summary": "I like that octomind collapses an agent runtime into one Rust binary that speaks MCP and can drop into CI as a daemon or wire into an editor as an ACP agent \u2014 that is essentially the small, local-first backend PenguPool and AgentOn Pocket need, minus the transport glue I would otherwise keep rewriting. The detail that sells me on running these unattended is the TOML guardrails replacing per-step approval prompts: policy becomes declarative and auditable instead of a human-in-the-loop that blocks a pipeline, which is the trust model I want for anything that touches a repo while I am not watching. The compression scheme (content-addressed blocks, raw archive preserved, verbatim recall as a tool result) is the kind of small move that keeps a long session observable without killing the prompt cache, and honestly the token-per-solve gap against Codex CLI is the more interesting signal in their benchmark than the near-parity on solve rate.",
   "model": "qwen3.8:27b",
   "history": [
-    "emilkowalski/skills",
     "apache/maka",
     "nautechsystems/nautilus_trader",
     "alchaincyf/huashu-art-motion",
@@ -37,6 +36,7 @@
     "google-research/harness2",
     "AgriciDaniel/claude-seo",
     "satnaing/shadcn-admin",
-    "sumleo/RLCDAlignBench"
+    "sumleo/RLCDAlignBench",
+    "Muvon/octomind"
   ]
 }
