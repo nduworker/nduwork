@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-12",
-  "repo": "Muvon/octomind",
-  "url": "https://github.com/Muvon/octomind",
-  "description": "Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Runs in terminal, CI, or as a daemon.",
-  "language": "Rust",
-  "stars": 669,
-  "summary": "I like that octomind collapses an agent runtime into one Rust binary that speaks MCP and can drop into CI as a daemon or wire into an editor as an ACP agent \u2014 that is essentially the small, local-first backend PenguPool and AgentOn Pocket need, minus the transport glue I would otherwise keep rewriting. The detail that sells me on running these unattended is the TOML guardrails replacing per-step approval prompts: policy becomes declarative and auditable instead of a human-in-the-loop that blocks a pipeline, which is the trust model I want for anything that touches a repo while I am not watching. The compression scheme (content-addressed blocks, raw archive preserved, verbatim recall as a tool result) is the kind of small move that keeps a long session observable without killing the prompt cache, and honestly the token-per-solve gap against Codex CLI is the more interesting signal in their benchmark than the near-parity on solve rate.",
+  "date": "2026-12-13",
+  "repo": "colbymchenry/codegraph",
+  "url": "https://github.com/colbymchenry/codegraph",
+  "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
+  "language": "TypeScript",
+  "stars": 80156,
+  "summary": "I like that CodeGraph pre-computes a semantic call-and-dependency graph of your codebase in a Rust kernel and exposes it over MCP, so an agent session skips the expensive \"grep through four hundred files to reconstruct the call graph\" phase and just queries structure directly. For PenguPool, where I'm routing many concurrent Claude and Codex sessions at once, cutting tool calls per session is the difference between a workflow that finishes in reasonable time and one that burns through context before it gets to the actual edit. The 100% local, no-cloud round-trip design and the mixed iOS / React Native / Expo bridging (relevant to Oh Tidepool's native layer) make it something I can slot into a pipeline and trust without auditing a vendor's telemetry.",
   "model": "qwen3.8:27b",
   "history": [
-    "apache/maka",
     "nautechsystems/nautilus_trader",
     "alchaincyf/huashu-art-motion",
     "sgl-project/sglang",
@@ -37,6 +36,7 @@
     "AgriciDaniel/claude-seo",
     "satnaing/shadcn-admin",
     "sumleo/RLCDAlignBench",
-    "Muvon/octomind"
+    "Muvon/octomind",
+    "colbymchenry/codegraph"
   ]
 }
