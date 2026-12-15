@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-13",
-  "repo": "colbymchenry/codegraph",
-  "url": "https://github.com/colbymchenry/codegraph",
-  "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
-  "language": "TypeScript",
-  "stars": 80156,
-  "summary": "I like that CodeGraph pre-computes a semantic call-and-dependency graph of your codebase in a Rust kernel and exposes it over MCP, so an agent session skips the expensive \"grep through four hundred files to reconstruct the call graph\" phase and just queries structure directly. For PenguPool, where I'm routing many concurrent Claude and Codex sessions at once, cutting tool calls per session is the difference between a workflow that finishes in reasonable time and one that burns through context before it gets to the actual edit. The 100% local, no-cloud round-trip design and the mixed iOS / React Native / Expo bridging (relevant to Oh Tidepool's native layer) make it something I can slot into a pipeline and trust without auditing a vendor's telemetry.",
+  "date": "2026-12-15",
+  "repo": "ZSeven-W/openpencil",
+  "url": "https://github.com/ZSeven-W/openpencil",
+  "description": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
+  "language": "Rust",
+  "stars": 7612,
+  "summary": "I'm skeptical of \"world's first\" branding, but the engineering underneath OpenPencil is the part worth staring at: a single Rust binary that treats vector design as diffable JSON (`.op` files), exposes a built-in MCP server so you can drive the canvas from Claude Code or Codex, and runs a concurrent-agent orchestrator that decomposes a page into spatial sub-tasks and fans them out to parallel workers. That fan-out pattern maps almost directly onto what I'm already doing in PenguPool and AgentOn Pocket, except here the work items are UI regions rather than code tasks, and the per-model prompt adaptation (full reasoning chain for Claude, stripped-down instructions for MiniMax or Qwen) is the kind of quiet, unglamorous engineering that removes real toil. For the iteration loop on Proreerfolio's UI, being able to pipe a spec through `op design` from a terminal and export React-plus-Tailwind in one shot is exactly the local-first, composable pipeline I want wired into my build rather than another SaaS tab.",
   "model": "qwen3.8:27b",
   "history": [
-    "nautechsystems/nautilus_trader",
     "alchaincyf/huashu-art-motion",
     "sgl-project/sglang",
     "ghostty-org/ghostty",
@@ -37,6 +36,7 @@
     "satnaing/shadcn-admin",
     "sumleo/RLCDAlignBench",
     "Muvon/octomind",
-    "colbymchenry/codegraph"
+    "colbymchenry/codegraph",
+    "ZSeven-W/openpencil"
   ]
 }
