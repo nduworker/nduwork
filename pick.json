@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-15",
-  "repo": "ZSeven-W/openpencil",
-  "url": "https://github.com/ZSeven-W/openpencil",
-  "description": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
-  "language": "Rust",
-  "stars": 7612,
-  "summary": "I'm skeptical of \"world's first\" branding, but the engineering underneath OpenPencil is the part worth staring at: a single Rust binary that treats vector design as diffable JSON (`.op` files), exposes a built-in MCP server so you can drive the canvas from Claude Code or Codex, and runs a concurrent-agent orchestrator that decomposes a page into spatial sub-tasks and fans them out to parallel workers. That fan-out pattern maps almost directly onto what I'm already doing in PenguPool and AgentOn Pocket, except here the work items are UI regions rather than code tasks, and the per-model prompt adaptation (full reasoning chain for Claude, stripped-down instructions for MiniMax or Qwen) is the kind of quiet, unglamorous engineering that removes real toil. For the iteration loop on Proreerfolio's UI, being able to pipe a spec through `op design` from a terminal and export React-plus-Tailwind in one shot is exactly the local-first, composable pipeline I want wired into my build rather than another SaaS tab.",
+  "date": "2026-12-16",
+  "repo": "Prefrontal-AI/latent-sparse-attention",
+  "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+  "description": "Code for Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention",
+  "language": "Python",
+  "stars": 513,
+  "summary": "I like that LSA cleanly separates the routing decision from the kernel: it clusters keys into hierarchical buckets in a learned latent space, queries score the centroids, and the attention kernel itself is never touched, which is how you get 72x prefill speedup over full attention on Qwen3.8-27B without rewriting a CUDA path. As an SGLang plugin that you mount into their serving image and drive with a single `lsa` command, it's the kind of small, composable, observable layer I want behind the long-context retrieval in Proreerfolio and the multi-session routing in PenguPool, where the cost of scoring every token against every other token is exactly the tax I'm trying to avoid. The D-LSA distillation path is the part that sells me on the honesty of the accuracy story: you don't retrain the model, you distill an indexer that tells the existing sparse-attention layer which keys to skip, so the engineering surface is small and the speedup claim is easy to audit.",
   "model": "qwen3.8:27b",
   "history": [
-    "alchaincyf/huashu-art-motion",
     "sgl-project/sglang",
     "ghostty-org/ghostty",
     "JimLiu/baocut",
@@ -37,6 +36,7 @@
     "sumleo/RLCDAlignBench",
     "Muvon/octomind",
     "colbymchenry/codegraph",
-    "ZSeven-W/openpencil"
+    "ZSeven-W/openpencil",
+    "Prefrontal-AI/latent-sparse-attention"
   ]
 }
