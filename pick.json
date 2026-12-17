@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-16",
-  "repo": "Prefrontal-AI/latent-sparse-attention",
-  "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
-  "description": "Code for Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention",
-  "language": "Python",
-  "stars": 513,
-  "summary": "I like that LSA cleanly separates the routing decision from the kernel: it clusters keys into hierarchical buckets in a learned latent space, queries score the centroids, and the attention kernel itself is never touched, which is how you get 72x prefill speedup over full attention on Qwen3.8-27B without rewriting a CUDA path. As an SGLang plugin that you mount into their serving image and drive with a single `lsa` command, it's the kind of small, composable, observable layer I want behind the long-context retrieval in Proreerfolio and the multi-session routing in PenguPool, where the cost of scoring every token against every other token is exactly the tax I'm trying to avoid. The D-LSA distillation path is the part that sells me on the honesty of the accuracy story: you don't retrain the model, you distill an indexer that tells the existing sparse-attention layer which keys to skip, so the engineering surface is small and the speedup claim is easy to audit.",
+  "date": "2026-12-17",
+  "repo": "coldteadotai/pr-lens",
+  "url": "https://github.com/coldteadotai/pr-lens",
+  "description": "The fastest way to understand code",
+  "language": "TypeScript",
+  "stars": 2488,
+  "summary": "PR Lens drops a visual architecture map and a step-by-step data-flow trace straight into the PR comment, so instead of reading a 400-line diff top to bottom you see which components moved, what the blast radius is, and whether the payload shapes on each arrow still line up. The \"what could break\" pass is the part I care about most: it flags a finding, attaches a concrete fix, and hands you a ready-to-use prompt for a coding agent, which slots neatly into how I already drive sessions through PenguPool. And the decision to build a custom renderer rather than bolting on Mermaid is the kind of small engineering call that tells me a team actually thought about cognitive load instead of shipping a generic diagram.",
   "model": "qwen3.8:27b",
   "history": [
-    "sgl-project/sglang",
     "ghostty-org/ghostty",
     "JimLiu/baocut",
     "oneo-me/onevra",
@@ -37,6 +36,7 @@
     "Muvon/octomind",
     "colbymchenry/codegraph",
     "ZSeven-W/openpencil",
-    "Prefrontal-AI/latent-sparse-attention"
+    "Prefrontal-AI/latent-sparse-attention",
+    "coldteadotai/pr-lens"
   ]
 }
