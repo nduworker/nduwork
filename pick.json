@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-17",
-  "repo": "coldteadotai/pr-lens",
-  "url": "https://github.com/coldteadotai/pr-lens",
-  "description": "The fastest way to understand code",
-  "language": "TypeScript",
-  "stars": 2488,
-  "summary": "PR Lens drops a visual architecture map and a step-by-step data-flow trace straight into the PR comment, so instead of reading a 400-line diff top to bottom you see which components moved, what the blast radius is, and whether the payload shapes on each arrow still line up. The \"what could break\" pass is the part I care about most: it flags a finding, attaches a concrete fix, and hands you a ready-to-use prompt for a coding agent, which slots neatly into how I already drive sessions through PenguPool. And the decision to build a custom renderer rather than bolting on Mermaid is the kind of small engineering call that tells me a team actually thought about cognitive load instead of shipping a generic diagram.",
+  "date": "2026-12-18",
+  "repo": "homeassistant-ai/ha-mcp",
+  "url": "https://github.com/homeassistant-ai/ha-mcp",
+  "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+  "language": "Python",
+  "stars": 8483,
+  "summary": "ha-mcp is an MCP server that exposes Home Assistant's 86 configuration and automation tools to any MCP-speaking client, so you can reconfigure or trigger automations in your smart home through a natural-language agent loop instead of clicking through the UI. What sells it to me is the in-process install that replaces the Docker / add-on / standalone-Python sprawl with a single Marketplace entry, plus an auth model that defaults to a dedicated local-only user and optional webhook \u2014 the kind of security hygiene you should expect from anything an agent can call with side effects. It's a clean, well-scoped example of the composable tool layer I'm trying to build around PenguPool and AgentOn Pocket: one domain system, a standard protocol surface, and a trust boundary you can actually reason about.",
   "model": "qwen3.8:27b",
   "history": [
-    "ghostty-org/ghostty",
     "JimLiu/baocut",
     "oneo-me/onevra",
     "garrytan/gstack",
@@ -37,6 +36,7 @@
     "colbymchenry/codegraph",
     "ZSeven-W/openpencil",
     "Prefrontal-AI/latent-sparse-attention",
-    "coldteadotai/pr-lens"
+    "coldteadotai/pr-lens",
+    "homeassistant-ai/ha-mcp"
   ]
 }
