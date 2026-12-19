@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-18",
-  "repo": "homeassistant-ai/ha-mcp",
-  "url": "https://github.com/homeassistant-ai/ha-mcp",
-  "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+  "date": "2026-12-19",
+  "repo": "Contrastive-LM/CLM",
+  "url": "https://github.com/Contrastive-LM/CLM",
+  "description": "Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.",
   "language": "Python",
-  "stars": 8483,
-  "summary": "ha-mcp is an MCP server that exposes Home Assistant's 86 configuration and automation tools to any MCP-speaking client, so you can reconfigure or trigger automations in your smart home through a natural-language agent loop instead of clicking through the UI. What sells it to me is the in-process install that replaces the Docker / add-on / standalone-Python sprawl with a single Marketplace entry, plus an auth model that defaults to a dedicated local-only user and optional webhook \u2014 the kind of security hygiene you should expect from anything an agent can call with side effects. It's a clean, well-scoped example of the composable tool layer I'm trying to build around PenguPool and AgentOn Pocket: one domain system, a standard protocol surface, and a trust boundary you can actually reason about.",
+  "stars": 3279,
+  "summary": "The core trick here is disaggregating state and action embeddings so they cache and reuse independently, turning what would normally be a slow generative loop into a cheap dot-product ranking step: a 75 MB reference head on top of a Qwen3-8B encoder, one RTX 4090, and up to 9\u00d7 lower latency than Jev on tool-calling and computer-use tasks. That is exactly the kind of small, local-first primitive I want slotted into PenguPool as a fast verifier that scores candidate agent trajectories or picks the best-of-N tool call without spinning up a full autoregressive inference pass. The typed-question API (Noul, Choice, Score) also maps cleanly onto Proreerfolio's job-fit checks, where I need to score a portfolio state against a role description rather than generate free-form text.",
   "model": "qwen3.8:27b",
   "history": [
-    "JimLiu/baocut",
     "oneo-me/onevra",
     "garrytan/gstack",
     "storytold/photocraft",
@@ -37,6 +36,7 @@
     "ZSeven-W/openpencil",
     "Prefrontal-AI/latent-sparse-attention",
     "coldteadotai/pr-lens",
-    "homeassistant-ai/ha-mcp"
+    "homeassistant-ai/ha-mcp",
+    "Contrastive-LM/CLM"
   ]
 }
