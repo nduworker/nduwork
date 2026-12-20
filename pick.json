@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-19",
-  "repo": "Contrastive-LM/CLM",
-  "url": "https://github.com/Contrastive-LM/CLM",
-  "description": "Contrastive Language Models (CLMs) are a new class of System One model trained with a contrastive learning objective that connects states and actions.",
-  "language": "Python",
-  "stars": 3279,
-  "summary": "The core trick here is disaggregating state and action embeddings so they cache and reuse independently, turning what would normally be a slow generative loop into a cheap dot-product ranking step: a 75 MB reference head on top of a Qwen3-8B encoder, one RTX 4090, and up to 9\u00d7 lower latency than Jev on tool-calling and computer-use tasks. That is exactly the kind of small, local-first primitive I want slotted into PenguPool as a fast verifier that scores candidate agent trajectories or picks the best-of-N tool call without spinning up a full autoregressive inference pass. The typed-question API (Noul, Choice, Score) also maps cleanly onto Proreerfolio's job-fit checks, where I need to score a portfolio state against a role description rather than generate free-form text.",
+  "date": "2026-12-20",
+  "repo": "tailscale/tailcat",
+  "url": "https://github.com/tailscale/tailcat",
+  "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+  "language": "Go",
+  "stars": 12588,
+  "summary": "Tailcat gives you WireGuard-encrypted point-to-point tunnels with NAT traversal through DERP, but strips out Tailscale's control plane entirely: no account, no daemon, no routing-table or DNS changes, just a short ephemeral address you exchange out of band and a userspace process that can pipe stdin/stdout, forward TCP ports, or proxy a Unix socket. What sells it to me is that the whole thing is importable as a Go library, so I can drop an encrypted channel into something like AgentOn Pocket without standing up a full Tailscale network just to move a session from my phone to a dev box. It does one thing cleanly and composes with everything else, which is the local-first, low-toil philosophy I try to keep in my own tools.",
   "model": "qwen3.8:27b",
   "history": [
-    "oneo-me/onevra",
     "garrytan/gstack",
     "storytold/photocraft",
     "AgentMemoryRepo/agentmemoryrepo",
@@ -37,6 +36,7 @@
     "Prefrontal-AI/latent-sparse-attention",
     "coldteadotai/pr-lens",
     "homeassistant-ai/ha-mcp",
-    "Contrastive-LM/CLM"
+    "Contrastive-LM/CLM",
+    "tailscale/tailcat"
   ]
 }
