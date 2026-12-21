@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-20",
-  "repo": "tailscale/tailcat",
-  "url": "https://github.com/tailscale/tailcat",
-  "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-  "language": "Go",
-  "stars": 12588,
-  "summary": "Tailcat gives you WireGuard-encrypted point-to-point tunnels with NAT traversal through DERP, but strips out Tailscale's control plane entirely: no account, no daemon, no routing-table or DNS changes, just a short ephemeral address you exchange out of band and a userspace process that can pipe stdin/stdout, forward TCP ports, or proxy a Unix socket. What sells it to me is that the whole thing is importable as a Go library, so I can drop an encrypted channel into something like AgentOn Pocket without standing up a full Tailscale network just to move a session from my phone to a dev box. It does one thing cleanly and composes with everything else, which is the local-first, low-toil philosophy I try to keep in my own tools.",
+  "date": "2026-12-21",
+  "repo": "HKUDS/CLI-Anything",
+  "url": "https://github.com/HKUDS/CLI-Anything",
+  "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+  "language": "Python",
+  "stars": 75173,
+  "summary": "The pitch is loud \u2014 \"make ALL software agent-native\" \u2014 but the actual pattern underneath is quiet and useful: wrap an existing app in a Click-based CLI that emits JSON alongside human-readable output, ship it as a pip-installable package, and let an agent call it like any other binary on $PATH. That's the missing link for PenguPool, where I route concurrent agent sessions through VS Code; a session is only as capable as the tool interfaces it can actually invoke, and a well-tested CLI with a 2,400-line pytest suite beats a fragile MCP adapter every time. I also like that the hub is just a registry of installable packages rather than a platform, which keeps the whole thing local-first and composable the way I want my agent tooling to stay.",
   "model": "qwen3.8:27b",
   "history": [
-    "garrytan/gstack",
     "storytold/photocraft",
     "AgentMemoryRepo/agentmemoryrepo",
     "confident-ai/deepeval",
@@ -37,6 +36,7 @@
     "coldteadotai/pr-lens",
     "homeassistant-ai/ha-mcp",
     "Contrastive-LM/CLM",
-    "tailscale/tailcat"
+    "tailscale/tailcat",
+    "HKUDS/CLI-Anything"
   ]
 }
