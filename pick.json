@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-21",
-  "repo": "HKUDS/CLI-Anything",
-  "url": "https://github.com/HKUDS/CLI-Anything",
-  "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+  "date": "2026-12-22",
+  "repo": "AgriciDaniel/claude-seo",
+  "url": "https://github.com/AgriciDaniel/claude-seo",
+  "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
   "language": "Python",
-  "stars": 75173,
-  "summary": "The pitch is loud \u2014 \"make ALL software agent-native\" \u2014 but the actual pattern underneath is quiet and useful: wrap an existing app in a Click-based CLI that emits JSON alongside human-readable output, ship it as a pip-installable package, and let an agent call it like any other binary on $PATH. That's the missing link for PenguPool, where I route concurrent agent sessions through VS Code; a session is only as capable as the tool interfaces it can actually invoke, and a well-tested CLI with a 2,400-line pytest suite beats a fragile MCP adapter every time. I also like that the hub is just a registry of installable packages rather than a platform, which keeps the whole thing local-first and composable the way I want my agent tooling to stay.",
+  "stars": 36592,
+  "summary": "I like claude-seo because it is a concrete, shipping example of the multi-agent fan-out pattern I am trying to make ergonomic in PenguPool: twenty specialist agents parallelize a site audit in roughly ten minutes, each scoped to one concern (crawlability, schema, Core Web Vitals, E-E-A-T) and each required to explain why its recommendation matters and how you will verify it. The GEO and agent-readiness sub-skills, llms.txt, WebMCP, Lighthouse Agentic Browsing, are the part that actually pulls me in, since the real question for every product page I ship with Proreerfolio or Oh Tidepool is whether an AI search engine can parse and cite it. The README is aggressively marketed, but 4,773 passing tests and an MIT license tell me the plugin itself is the useful artifact, not the surrounding community funnel.",
   "model": "qwen3.8:27b",
   "history": [
-    "storytold/photocraft",
     "AgentMemoryRepo/agentmemoryrepo",
     "confident-ai/deepeval",
     "JetBrains/thinkrail",
@@ -37,6 +36,7 @@
     "homeassistant-ai/ha-mcp",
     "Contrastive-LM/CLM",
     "tailscale/tailcat",
-    "HKUDS/CLI-Anything"
+    "HKUDS/CLI-Anything",
+    "AgriciDaniel/claude-seo"
   ]
 }
