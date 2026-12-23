@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-22",
-  "repo": "AgriciDaniel/claude-seo",
-  "url": "https://github.com/AgriciDaniel/claude-seo",
-  "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
+  "date": "2026-12-23",
+  "repo": "krafton-ai/WHALE",
+  "url": "https://github.com/krafton-ai/WHALE",
+  "description": "Official implementation of WHALE (Weight-Harness Alternating Learning)",
   "language": "Python",
-  "stars": 36592,
-  "summary": "I like claude-seo because it is a concrete, shipping example of the multi-agent fan-out pattern I am trying to make ergonomic in PenguPool: twenty specialist agents parallelize a site audit in roughly ten minutes, each scoped to one concern (crawlability, schema, Core Web Vitals, E-E-A-T) and each required to explain why its recommendation matters and how you will verify it. The GEO and agent-readiness sub-skills, llms.txt, WebMCP, Lighthouse Agentic Browsing, are the part that actually pulls me in, since the real question for every product page I ship with Proreerfolio or Oh Tidepool is whether an AI search engine can parse and cite it. The README is aggressively marketed, but 4,773 passing tests and an MIT license tell me the plugin itself is the useful artifact, not the surrounding community funnel.",
+  "stars": 71,
+  "summary": "WHALE treats the harness\u2014the context window, tool routing, control flow around a model\u2014as a first-class optimization variable alongside the weights, which is exactly the axis I've been hand-tuning in PenguPool and AgentOn Pocket without a principled loop to tell me when the harness is the bottleneck and when the weights are. The recipe is refreshingly small: alternate a few steps of rejection-sampling fine-tuning with a meta-harness search under a fixed per-cycle budget, and the four launchers (weight-only, harness-only, WHALE, adaptive) make the ablation honest instead of buried in a leaderboard. I like that it ships as Apache-2.0 code with a vendored training framework per domain and a single `alternate.sh` driver rather than a \"coming soon\" blog post; I can drop that alternation loop into a local experiment and watch whether a better harness for my agent sessions actually compounds with a small weight update, instead of guessing.",
   "model": "qwen3.8:27b",
   "history": [
-    "AgentMemoryRepo/agentmemoryrepo",
     "confident-ai/deepeval",
     "JetBrains/thinkrail",
     "sumleo/RLCDAlignBench",
@@ -37,6 +36,7 @@
     "Contrastive-LM/CLM",
     "tailscale/tailcat",
     "HKUDS/CLI-Anything",
-    "AgriciDaniel/claude-seo"
+    "AgriciDaniel/claude-seo",
+    "krafton-ai/WHALE"
   ]
 }
