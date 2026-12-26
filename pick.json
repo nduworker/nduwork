@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-25",
-  "repo": "unclecode/crawl4ai",
-  "url": "https://github.com/unclecode/crawl4ai",
-  "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-  "language": "Python",
-  "stars": 89415,
-  "summary": "I like that crawl4ai is the same Apache-2.0 crawler whether you run it in your own Python process or behind their cloud, so the ingestion layer for Proreerfolio's grounded job-fit checks can stay local and observable until I actually need their proxy pool for bot-walled sites. The `pip install crawl4ai && crawl4ai-setup` path is the kind of two-command setup that removes the browser-automation toil I usually spend an afternoon on, and the MCP endpoint means a PenguPool agent session can call `/scrape` or `/extract` as just another tool without me wiring a custom adapter. What sells it to me is the output contract: clean Markdown and structured JSON, not a soup of HTML I have to parse, which is exactly what a RAG pipeline or a job-posting ingestion job needs on the other end.",
+  "date": "2026-12-26",
+  "repo": "oneo-dev/onevra",
+  "url": "https://github.com/oneo-dev/onevra",
+  "description": "Native desktop UI components for Go, built on MyGo",
+  "language": "Go",
+  "stars": 359,
+  "summary": "Onevra is a native desktop UI kit for Go built on MyGo \u2014 themed controls, window shells, Lucide icons \u2014 that lets you ship a single static binary without bundling a Chromium runtime. I like the component contract: the application owns state, persistence, and async work while components stay as pure views, which mirrors how I structure the session-routing layer in PenguPool. If I ever want a local desktop companion for AgentOn Pocket that watches and routes agent sessions without a network round-trip, this is the first Go UI library that wouldn't make the thing feel like a terminal with a border.",
   "model": "qwen3.8:27b",
   "history": [
-    "sumleo/RLCDAlignBench",
     "anthropics/knowledge-work-plugins",
     "Prefrontal-AI/latent-sparse-attention",
     "VictorTaelin/uniichat",
@@ -37,6 +36,7 @@
     "AgriciDaniel/claude-seo",
     "krafton-ai/WHALE",
     "snap-research/locomo",
-    "unclecode/crawl4ai"
+    "unclecode/crawl4ai",
+    "oneo-dev/onevra"
   ]
 }
