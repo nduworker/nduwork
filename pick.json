@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-26",
-  "repo": "oneo-dev/onevra",
-  "url": "https://github.com/oneo-dev/onevra",
-  "description": "Native desktop UI components for Go, built on MyGo",
-  "language": "Go",
-  "stars": 359,
-  "summary": "Onevra is a native desktop UI kit for Go built on MyGo \u2014 themed controls, window shells, Lucide icons \u2014 that lets you ship a single static binary without bundling a Chromium runtime. I like the component contract: the application owns state, persistence, and async work while components stay as pure views, which mirrors how I structure the session-routing layer in PenguPool. If I ever want a local desktop companion for AgentOn Pocket that watches and routes agent sessions without a network round-trip, this is the first Go UI library that wouldn't make the thing feel like a terminal with a border.",
+  "date": "2026-12-27",
+  "repo": "VectifyAI/PageIndex",
+  "url": "https://github.com/VectifyAI/PageIndex",
+  "description": "\ud83d\udcd1 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+  "language": "Python",
+  "stars": 41430,
+  "summary": "I like that PageIndex replaces the vector index with a hierarchical tree built from document layout and lets the LLM reason its way down the branches, so every retrieval step is traceable to a specific page rather than an opaque cosine score. For Proreerfolio's job-fit checks and the long regulatory or bioinformatics papers I run into, that auditability matters more than a marginal recall gain, and the local SDK mode (bring your own key, no cloud lock-in) slots cleanly into the small composable pipelines I prefer. The one thing I'd want to stress-test before wiring it in is query latency: reasoning over a tree is slower than a flat ANN lookup, so this is a retrieval layer I'd reach for where correctness and explainability beat throughput.",
   "model": "qwen3.8:27b",
   "history": [
-    "anthropics/knowledge-work-plugins",
     "Prefrontal-AI/latent-sparse-attention",
     "VictorTaelin/uniichat",
     "heygen-com/hyperframes",
@@ -37,6 +36,7 @@
     "krafton-ai/WHALE",
     "snap-research/locomo",
     "unclecode/crawl4ai",
-    "oneo-dev/onevra"
+    "oneo-dev/onevra",
+    "VectifyAI/PageIndex"
   ]
 }
