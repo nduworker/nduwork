@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-27",
-  "repo": "VectifyAI/PageIndex",
-  "url": "https://github.com/VectifyAI/PageIndex",
-  "description": "\ud83d\udcd1 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+  "date": "2026-12-28",
+  "repo": "confident-ai/deepeval",
+  "url": "https://github.com/confident-ai/deepeval",
+  "description": "The LLM Evaluation Framework",
   "language": "Python",
-  "stars": 41430,
-  "summary": "I like that PageIndex replaces the vector index with a hierarchical tree built from document layout and lets the LLM reason its way down the branches, so every retrieval step is traceable to a specific page rather than an opaque cosine score. For Proreerfolio's job-fit checks and the long regulatory or bioinformatics papers I run into, that auditability matters more than a marginal recall gain, and the local SDK mode (bring your own key, no cloud lock-in) slots cleanly into the small composable pipelines I prefer. The one thing I'd want to stress-test before wiring it in is query latency: reasoning over a tree is slower than a flat ANN lookup, so this is a retrieval layer I'd reach for where correctness and explainability beat throughput.",
+  "stars": 20531,
+  "summary": "DeepEval is basically pytest for LLM systems, and the agent-specific metrics \u2014 tool correctness, step efficiency, plan adherence \u2014 are exactly the checks I need to sanity-check the sessions PenguPool is routing across my machine without eyeballing every trace. The fact that G-Eval and the hallucination checks run locally rather than phoning home to a cloud judge keeps it in the same local-first, observable spirit as everything else I build. I'd wire it into Proreerfolio's job-fit pipeline next: a grounded-r\u00e9sum\u00e9 claim that fails a hallucination metric shouldn't reach a candidate, and that's a one-liner if the eval is already in the loop.",
   "model": "qwen3.8:27b",
   "history": [
-    "Prefrontal-AI/latent-sparse-attention",
     "VictorTaelin/uniichat",
     "heygen-com/hyperframes",
     "homeassistant-ai/ha-mcp",
@@ -37,6 +36,7 @@
     "snap-research/locomo",
     "unclecode/crawl4ai",
     "oneo-dev/onevra",
-    "VectifyAI/PageIndex"
+    "VectifyAI/PageIndex",
+    "confident-ai/deepeval"
   ]
 }
