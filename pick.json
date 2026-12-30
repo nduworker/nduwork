@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-29",
-  "repo": "peterjohannmedina/heurchain",
-  "url": "https://github.com/peterjohannmedina/heurchain",
-  "description": "HeurChain: Two-Tier Consolidating Memory for AI Agents \u2014 heuristic chaining for persistent agentic memory with hippocampal-inspired consolidation",
-  "language": "Go",
-  "stars": 15,
-  "summary": "HeurChain is a self-hosted memory broker (one Go binary, Docker Compose, no cloud account) that lets multiple agent harnesses write facts and pull them back via fused BM25-plus-vector search, and the token math is the hook: roughly 5,000 input tokens per LoCoMo question versus about 117,000 for full conversation history, with quality within a couple of percentage points. That lands directly on PenguPool and AgentOn Pocket, where I'm already routing concurrent Claude and Codex sessions and would far rather share a consolidated store than re-serialize context into every prompt. The selective-recall hook that only injects records when a prompt genuinely depends on prior work, plus the hippocampal-consolidation framing that will make my bioinformatics brain smile, are the kind of small, opinionated design choices I respect.",
+  "date": "2026-12-30",
+  "repo": "thinkrail/thinkrail",
+  "url": "https://github.com/thinkrail/thinkrail",
+  "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+  "language": "TypeScript",
+  "stars": 8662,
+  "summary": "I like that ThinkRail wraps git worktrees into a first-class workspace model so an agent can spin up a parallel branch, do its work, and you merge or discard the result without ever dirtying your main checkout \u2014 it's the same isolation logic I route through in PenguPool, but here it's baked into the IDE chrome instead of something you wire up yourself. The spec-graph idea, where durable project knowledge and reusable skills persist across sessions, is the part I find genuinely interesting for anyone running long-lived agent loops, though I'll believe the \"gets better every time you use it\" tagline only after I've watched it survive a messy refactor. It's a JetBrains incubator project built around their `pi` coding agent, and the extension surface that lets the agent generate its own helper tools mid-session is the kind of composable, local-first design I'd want to see in PenguPool before I trust a session to do anything unattended.",
   "model": "qwen3.8:27b",
   "history": [
-    "heygen-com/hyperframes",
     "homeassistant-ai/ha-mcp",
     "amontlabs/lcu",
     "wshobson/agents",
@@ -37,6 +36,7 @@
     "oneo-dev/onevra",
     "VectifyAI/PageIndex",
     "confident-ai/deepeval",
-    "peterjohannmedina/heurchain"
+    "peterjohannmedina/heurchain",
+    "thinkrail/thinkrail"
   ]
 }
