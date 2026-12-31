@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-30",
-  "repo": "thinkrail/thinkrail",
-  "url": "https://github.com/thinkrail/thinkrail",
-  "description": "ThinkRail is the agentic IDE that gets better every time you use it",
-  "language": "TypeScript",
-  "stars": 8662,
-  "summary": "I like that ThinkRail wraps git worktrees into a first-class workspace model so an agent can spin up a parallel branch, do its work, and you merge or discard the result without ever dirtying your main checkout \u2014 it's the same isolation logic I route through in PenguPool, but here it's baked into the IDE chrome instead of something you wire up yourself. The spec-graph idea, where durable project knowledge and reusable skills persist across sessions, is the part I find genuinely interesting for anyone running long-lived agent loops, though I'll believe the \"gets better every time you use it\" tagline only after I've watched it survive a messy refactor. It's a JetBrains incubator project built around their `pi` coding agent, and the extension surface that lets the agent generate its own helper tools mid-session is the kind of composable, local-first design I'd want to see in PenguPool before I trust a session to do anything unattended.",
+  "date": "2026-12-31",
+  "repo": "Prefrontal-AI/latent-sparse-attention",
+  "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+  "description": "Code for Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention",
+  "language": "Python",
+  "stars": 519,
+  "summary": "I like the core trick here \u2014 cluster keys hierarchically in a learned latent space so each query scores bucket centroids instead of every key, which leaves the attention kernel untouched and makes LSA a drop-in SGLang plugin rather than a rewrite. For PenguPool, where I'm routing many concurrent agent sessions and context length is the thing that quietly eats my GPU budget, a 72x prefill speedup on a 27B model at 1M tokens is the kind of leverage that lets me keep sessions alive longer without babysitting memory. The deployment story is still heavy \u2014 a 26 GB image, CUDA 12 pinned, H200-class hardware \u2014 so this is a research-direction star more than something I'd wire into a laptop today, but the \"only decides which keys to read\" framing is exactly the composable, kernel-agnostic design I want to see more of.",
   "model": "qwen3.8:27b",
   "history": [
-    "homeassistant-ai/ha-mcp",
     "amontlabs/lcu",
     "wshobson/agents",
     "RizRiyz/luvus",
@@ -37,6 +36,7 @@
     "VectifyAI/PageIndex",
     "confident-ai/deepeval",
     "peterjohannmedina/heurchain",
-    "thinkrail/thinkrail"
+    "thinkrail/thinkrail",
+    "Prefrontal-AI/latent-sparse-attention"
   ]
 }
