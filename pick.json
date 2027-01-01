@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-31",
-  "repo": "Prefrontal-AI/latent-sparse-attention",
-  "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
-  "description": "Code for Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention",
+  "date": "2027-01-01",
+  "repo": "jamiepine/voicebox",
+  "url": "https://github.com/jamiepine/voicebox",
+  "description": "The open-source AI voice studio. Clone, dictate, create.",
   "language": "Python",
-  "stars": 519,
-  "summary": "I like the core trick here \u2014 cluster keys hierarchically in a learned latent space so each query scores bucket centroids instead of every key, which leaves the attention kernel untouched and makes LSA a drop-in SGLang plugin rather than a rewrite. For PenguPool, where I'm routing many concurrent agent sessions and context length is the thing that quietly eats my GPU budget, a 72x prefill speedup on a 27B model at 1M tokens is the kind of leverage that lets me keep sessions alive longer without babysitting memory. The deployment story is still heavy \u2014 a 26 GB image, CUDA 12 pinned, H200-class hardware \u2014 so this is a research-direction star more than something I'd wire into a laptop today, but the \"only decides which keys to read\" framing is exactly the composable, kernel-agnostic design I want to see more of.",
+  "stars": 64273,
+  "summary": "I like that Voicebox collapses the whole voice I/O loop\u2014zero-shot cloning, nine TTS engines behind one interface, global-hotkey dictation\u2014into a single local binary that never phones home, which is exactly the small, trustable system I want running on my own hardware. The OpenAI-compatible `POST /v1/audio/speech` endpoint is the detail that sells me on composability: swap a base URL and any existing pipeline or agent session in PenguPool gets a local voice without rewriting a line of client code. Pairing that with MCP-aware voice profiles means I can finally route a spoken prompt through my phone-driven agent sessions in AgentOn Pocket without shelling every utterance out to ElevenLabs.",
   "model": "qwen3.8:27b",
   "history": [
-    "amontlabs/lcu",
     "wshobson/agents",
     "RizRiyz/luvus",
     "ai-job-search-dev/ai-job-search",
@@ -37,6 +36,7 @@
     "confident-ai/deepeval",
     "peterjohannmedina/heurchain",
     "thinkrail/thinkrail",
-    "Prefrontal-AI/latent-sparse-attention"
+    "Prefrontal-AI/latent-sparse-attention",
+    "jamiepine/voicebox"
   ]
 }
